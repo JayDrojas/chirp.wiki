@@ -38,13 +38,9 @@ This web app uses the following API routes to dynamically update the page to cre
   * `POST /api/user_image/`
   * `PUT /api/user_image/:id/`
 
-## Search
+## Search (bonus)
 
 * A logged in user will have a have the chance to search for a user to follow or search for a tweet. (bonus)
-  
-  * `POST /api/library/:userid`
-  * `GET /api/library/:userid`
-  * `DELETE /api/library/:userid/`
 
 ## Tags
 
