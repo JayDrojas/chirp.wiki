@@ -15,11 +15,11 @@ This web app uses the following API routes to dynamically update the page to cre
 
 * A logged in user can create, edit, delete a comment.
   
-  * `GET /api/comments/`
-  * `GET /api/comments/:id/`
-  * `DELETE /api/comments/:id/`
-  * `POST /api/comments/`
-  * `PUT /api/comments/:id/`
+  * `GET /api/replies/`
+  * `GET /api/replies/:id/`
+  * `DELETE /api/replies/:id/`
+  * `POST /api/replies/`
+  * `PUT /api/replies/:id/`
 
 ## Follows
 
