@@ -1,3 +1,4 @@
+![twilight_db](https://user-images.githubusercontent.com/86801740/167513288-8d2e3288-0669-4d55-8e4a-116dccda418d.jpg)
 [DB Schema link](https://dbdiagram.io/d/62799f667f945876b6e6175e)
 
 # **Database Schema**
