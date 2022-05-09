@@ -19,7 +19,7 @@
 | content         | decimal   | not null              |
 | created_at_date | date      | not null              |
 
-## `Comments`
+## `Comments/Replies`
 
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
