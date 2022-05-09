@@ -44,6 +44,6 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## Tags
 
-* In order to find games based on tags/genre we want to be able to get from tags.
+* In order to find certain tweets based on tags we want to be able to get from tags.
   
-  * `GET /api/tags/id`
+  * `GET /api/tags/:id`
