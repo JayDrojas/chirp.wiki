@@ -4,7 +4,7 @@ This is a clone of Twitter!
 ## [Feature List](https://github.com/Cmizell186/vapor/wiki/Feature-List)
 * Check out all intended features of Twilight
 
-## [Backend Routes](https://github.com/Cmizell186/vapor/wiki/Backend-Routes)
+## [Backend Routes](https://github.com/JayDrojas/chirper/wiki/Backend-Routes)
 * Check out all routes used in Twilight
 
 ## [Database Schema](https://github.com/Cmizell186/vapor/wiki/Database-Schema)
