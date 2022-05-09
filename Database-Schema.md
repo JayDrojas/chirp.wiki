@@ -1,3 +1,5 @@
+[DB Schema link](https://dbdiagram.io/d/62799f667f945876b6e6175e)
+
 # **Database Schema**
 
 ## `Users`
