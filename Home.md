@@ -10,5 +10,5 @@ This is a clone of Twitter!
 ## [Database Schema](https://github.com/JayDrojas/chirper/wiki/Database-Schema)
 * Check out the database Twilight utilizes in PostgreSQL
 
-## [User Stories](https://github.com/Cmizell186/vapor/wiki/User-Stories)
+## [User Stories](https://github.com/JayDrojas/chirper/wiki/User-Stories)
 * Check out user intended interactions with Twilight
