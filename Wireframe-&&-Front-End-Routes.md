@@ -3,13 +3,13 @@
 A logged in user may delete one of their own tweets, removing it from the list of visible tweets without causing a refresh/redirect.
 
 Splash
- `GET /`
+* `GET /`
 
 Profile Page
- `GET /users/:id`
+* `GET /users/:id`
 
 Single Tweet
- `GET /tweets/:id`
+* `GET /tweets/:id`
 
 Single Reply
- `PUT /replies/:id`
+* `PUT /replies/:id`
